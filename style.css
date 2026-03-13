@@ -1,0 +1,49 @@
+.parent-navigation{
+    border: 0px solid black;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    background-color: grey;
+    align-items: center;
+ 
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.children-nav{
+    border: 0px solid blue;
+    color: white;
+
+}
+.logo{
+    height: 50px;
+   
+}
+.children-nav a
+{
+    color: white;
+    text-decoration: none;
+}
+body{
+    margin: 0px;
+    font-family: 'Segoe UI';
+}
+.logo-parent
+{
+    display: flex;
+    align-items: center;
+}
+.parent-header{
+    border: 1px solid black;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.children-header{
+    border: 1px solid blue;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+
+}
